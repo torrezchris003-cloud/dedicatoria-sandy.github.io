@@ -1,0 +1,9 @@
+.boton-container {
+  position: absolute;
+  bottom: 40px;
+  z-index: 10000;
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  color: #f20000;
+}

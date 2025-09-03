@@ -1,0 +1,57 @@
+body, html {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  height: 100%;
+  background: black;
+  font-family: 'Georgia', serif;
+  color: #ffe;
+}
+
+canvas#espacio {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+}
+
+.intro {
+  perspective: 800px;
+  height: 100vh;
+  overflow: hidden;
+  display: flex;
+  align-items: flex;
+  justify-content: center;
+}
+
+.texto {
+  transform: rotateX(25deg);
+  animation: scrollTexto 60s linear forwards;
+  font-size: 1.5rem;
+  text-align: center;
+  max-width: 600px;
+  line-height: 2.2rem;
+}
+
+@keyframes scrollTexto {
+  0% {
+    transform: rotateX(25deg) translateY(100vh);
+    opacity: 0;
+  }
+  10% {
+    opacity: 1;
+  }
+  100% {
+    transform: rotateX(25deg) translateY(-550vh);
+    opacity: 0;
+  }
+}
+
+@media (max-width: 600px) {
+  .texto {
+    font-size: 1.1rem;
+    line-height: 1.8rem;
+    max-width: 90%;
+  }
+}

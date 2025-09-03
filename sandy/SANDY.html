@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title> Esta Carta es Secreta Sandy</title>
+  <link rel="stylesheet" href="css/sandy.css">
+</head>
+<body>
+
+  <div class="corazones"></div>
+
+  <div id="passwordScreen" class="pantalla contraseña-pantalla activo">
+    <img src="https://acortar.link/el8Gwt" alt="Imagen decorativa" class="contraseña-img">
+    <h2>🔒 Ingresa la contraseña</h2>
+    <div class="input-display" id="inputDisplay">••••</div>
+    <div class="teclado">
+      <button class="key" onclick="enterDigit('1')">1</button>
+      <button class="key" onclick="enterDigit('2')">2</button>
+      <button class="key" onclick="enterDigit('3')">3</button>
+      <button class="key" onclick="enterDigit('4')">4</button>
+      <button class="key" onclick="enterDigit('5')">5</button>
+      <button class="key" onclick="enterDigit('6')">6</button>
+      <button class="key" onclick="enterDigit('7')">7</button>
+      <button class="key" onclick="enterDigit('8')">8</button>
+      <button class="key" onclick="enterDigit('9')">9</button>
+      <button class="key" onclick="checkPassword()">✔</button>
+      <button class="key" onclick="enterDigit('0')">0</button>
+      <button class="key" onclick="deleteLast()">⌫</button>
+    </div>
+  </div>
+
+  <div id="notepadScreen" class="pantalla">
+    <div class="bloc-de-notas">
+      <img src="imagen/yes.gif" alt="Imagen decorativa" class="nota-img">
+      <h3>📅 de Septiembre de 2025</h3>
+      <h4>💌 Sandy solo queria que lo sepas</h4>
+      <p>Esta es una de esas cartas que nunca hubiera querido que leyeras.
+         No porque no sea sincera, sino porque no sé qué pasará después. 
+         Me gusta hablar contigo, me divierto con mis chistes malos esos 
+         que tal vez te sacan una sonrisa o te hacen pensar “¿qué le pasa a este desubicado?”
+          jajaja y eso, aunque parezca poco, me ha hecho darme cuenta de algo..</p>
+      <p>Sé que esto puede sonar loco. Probablemente ya hay personas que te están pretendiendo,
+         y yo no quiero ser uno más en esa fila. Pero como una vez te dije....es mejor sacar todo que 
+         seguir guardándolo. Así que si por alguna razón lograste acertar el código y estás leyendo esto…
+          solo quería decirte que sí, hay algo que te quiero decir pero de frente no a distancia.....</p>
+
+      <p> Pero por el momento No lo podré demostrar, porque no quiero arriesgar lo que más valoro ahora... tu amistad.
+         No quiero echar a perder eso que tenemos, que me hace sentir bien cada vez que hablamos.
+          Por eso dejo esto aquí, como una confesión escondida. Si alguna vez quieres saber cuándo
+         y cómo sucedió, será solo si tú lo decides. Yo solo necesitaba sacarlo del pecho y solo queria que lo sepas..</p>
+      <p>Aunque esta carta parezca confusa, creo que ya sabes lo que intento decir. Y pase lo que pase después de leerla…
+         yo voy a seguir aquí. Como tu amigo. siempre esperando tu mensaje jajajajaj como me dices que no te escribo si no escribes tu primero jajaj. ♡</p>
+      <button class="back-btn" onclick="goBack()">🔙 Inicio</button>
+      <a href="final.html" class="boton-redireccion">Las Ultimas Palabras</a>
+    </div>
+  </div>
+
+  <script src="java/sandy.js"></script>
+</body>
+</html>

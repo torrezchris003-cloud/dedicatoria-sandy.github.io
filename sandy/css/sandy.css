@@ -1,0 +1,120 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Arial', sans-serif;
+  background: url('https://i.pinimg.com/originals/3f/1e/2f/3f1e2f3e8f3e4e3e3e3e3e3e3e3e3e3e.jpg') no-repeat center center fixed;
+  background-size: cover;
+  overflow-x: hidden;
+}
+
+.corazones {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.corazón {
+  position: absolute;
+  animation: caen linear forwards;
+  color: rgba(255, 0, 0, 0.6);
+}
+
+@keyframes caen {
+  to {
+    transform: translateY(100vh);
+    opacity: 0;
+  }
+}
+
+.pantalla {
+  display: none;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  text-align: center;
+  flex-direction: column;
+  position: relative;
+  z-index: 2;
+}
+
+.activo {
+  display: flex;
+}
+
+.contraseña-pantalla {
+  flex-direction: column;
+}
+
+.teclado {
+  display: grid;
+  grid-template-columns: repeat(3, 60px);
+  gap: 10px;
+  margin-top: 20px;
+  justify-content: center;
+}
+
+.key {
+  background-color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 20px;
+  padding: 15px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 4px 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.key:hover {
+  background-color: #e6f0f5;
+  transform: translateY(-3px);
+}
+
+.input-display {
+  font-size: 24px;
+  margin-top: 20px;
+  letter-spacing: 8px;
+}
+
+.bloc-de-notas {
+  background-color: #86eee0;
+  border: 3px solid #000;
+  padding: 20px;
+  border-radius: 20px;
+  width: 90%;
+  max-width: 500px;
+  text-align: left;
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+  line-height: 1.6;
+  box-shadow: 8px 8px 15px rgba(0, 0, 0, 0.2);
+}
+
+.nota-img {
+  width: 50%;
+  max-width: 450px;
+  height: auto;
+  border-radius: 15px;
+  margin-bottom: 15px;
+  box-shadow: 4px 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.back-btn {
+  display: inline-block;
+  margin-top: 15px;
+  background-color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  box-shadow: 4px 4px 8px rgba(0, 0, 0, 0.15);
+  transition: all 0.2s ease;
+}
+
+.back-btn:hover {
+  background-color: #ded8d8;
+  transform: translateY(-2px);
+}
